@@ -5,9 +5,9 @@ entity nand_gate is port (
     x, y:   in  bit;
     f:      out bit
 );
-end nand_gate;
+end entity nand_gate;
 
 architecture nand_gate_arch of nand_gate is
 begin
     f <= x nand y;
-end nand_gate_arch;
+end architecture nand_gate_arch;
