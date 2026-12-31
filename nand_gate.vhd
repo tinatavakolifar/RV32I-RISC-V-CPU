@@ -1,8 +1,9 @@
 library IEEE;
+use IEEE.std_logic_1164.all;
 
 entity nand_gate is port (
-    x, y:   in  bit;
-    f:      out bit
+    x, y:   in  std_logic;
+    f:      out std_logic
 );
 end entity nand_gate;
 
