@@ -13,7 +13,7 @@ component nand_gate is port (
 );
 end component nand_gate;
 begin
-    not_label: nand_gate port map(
+    x_not: nand_gate port map(
         x => x,
         y => x, 
         f => f);
