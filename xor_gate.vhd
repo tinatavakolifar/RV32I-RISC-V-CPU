@@ -1,32 +1,31 @@
 library IEEE;
+use IEEE.std_logic_1164.all;
 
 entity xor_gate is port (
-    x, y:   in  bit;
-    f:      out bit
+    x, y:   in  std_logic;
+    f:      out std_logic
 );
 end entity xor_gate;
 
 architecture xor_gate_arch of xor_gate is
 
 component not_gate is port(
-    x: in    bit;
-    f: out   bit
+    x: in    std_logic;
+    f: out   std_logic
 );
 end component not_gate;
 component and_gate is port (
-    x, y: in  bit;
-    f   : out bit
+    x, y: in  std_logic;
+    f   : out std_logic
 );
 end component;
 component or_gate is port (
-    x, y:   in  bit;
-    f:      out bit
+    x, y:   in  std_logic;
+    f:      out std_logic
 );
 end component or_gate;
 
-type input2array is array (0 to 1) of bit;
-signal x_not, y_not, p_1, p_2: bit;
-
+signal x_not, y_not, p_1, p_2: std_logic;
 begin
     xNot:   not_gate port map (
         x => x,
